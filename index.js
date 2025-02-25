@@ -3,7 +3,7 @@ const toolCache = require('@actions/tool-cache');
 const process = require('process');
 const childProcess = require('child_process');
 const https = require('https');
-//test
+//testing glpoc
 
 async function getReleases() {
   const githubToken = core.getInput("github_token"); // <= resolved from action.yml default
